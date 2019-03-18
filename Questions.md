@@ -1,3 +1,5 @@
 1. Given a development Task, create [ISML](https://documentation.b2c.commercecloud.salesforce.com/DOC2/index.jsp?topic=%2Fcom.demandware.dochelp%2FSiteDevelopment%2FSteppingThroughaScript.html) templates that use the following ISML functionality: [local include](https://github.com/luciusBlueAcorn/B2C-exam/wiki/-isinclude---), [remote include](https://github.com/luciusBlueAcorn/B2C-exam/wiki/-isinclude---), [modules](https://github.com/luciusBlueAcorn/B2C-exam/wiki/-ismodule---), and [components](https://github.com/luciusBlueAcorn/B2C-exam/wiki/iscomponent)
 
 2. [Configure](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Configuring-a-Script-Debugging-Session) and use the debugger to inspect [script](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Running-the-Script-Debugger) and [pipeline](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Debugging-Pipelines) functions
+
+3. Given a requirement, create a Javascript controller that leverages a script and renders a template/JSON
