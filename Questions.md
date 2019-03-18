@@ -43,4 +43,4 @@
 
 10. Given code that violates documented best practices, identify the issues and modify the code to conform to best practices including performance and scalability
 
-11. Given a business requirement, use OCAPI Shop and Data APIs to enable interoperability with an external system
+11. Given a business requirement, use [OCAPI](https://github.com/luciusBlueAcorn/B2C-exam/wiki/OCAPI) Shop and Data APIs to enable interoperability with an external system
