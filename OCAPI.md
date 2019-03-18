@@ -56,4 +56,14 @@ version identifier format: `vYEAR_RELEASE`
 
 provide **parameter** "locale" or **header** "Accept-Language"
 
+## AUTHENTICATION
 
+### JWT
+
+after authentication, you get a token
+
+### OAuth2.0
+
+used in cases where JWT does not fit
+1. Data API for server to server communication
+2. Shop API or Data API when Business Manager user interacts with the system
