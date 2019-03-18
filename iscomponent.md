@@ -5,7 +5,7 @@
 
 Allows dev to include output of pipeline in a page.
 
-Like a remote include, except it allows for arbitrary attributes and can have a different caching policy than the included page
+Like a [remote include](https://github.com/luciusBlueAcorn/B2C-exam/wiki/-isinclude---), except it allows for arbitrary attributes and can have a different caching policy than the included page
 
 ## syntax
 
