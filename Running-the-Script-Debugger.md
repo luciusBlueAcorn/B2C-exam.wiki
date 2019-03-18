@@ -1,5 +1,5 @@
 ## Docs
-[script debugger docs]https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/RunningtheScriptDebugger.html)
+[script debugger docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/RunningtheScriptDebugger.html)
 
 ## How To
 
