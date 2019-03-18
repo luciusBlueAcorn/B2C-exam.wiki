@@ -1,1 +1,1 @@
-1. Given a development Task, create ISML templates that use the following ISML functionality: local include, remote include, modules, and components
+1. Given a development Task, create ISML templates that use the following ISML functionality: [local include](https://github.com/luciusBlueAcorn/B2C-exam/wiki/-isinclude---), [remote include](https://github.com/luciusBlueAcorn/B2C-exam/wiki/-isinclude---), modules, and components
