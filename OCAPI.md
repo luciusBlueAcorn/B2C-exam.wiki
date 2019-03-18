@@ -1,28 +1,31 @@
+## About
+
 RESTful API
+
+## Types
 
 1. Shop API - storefront interaction
 2. Data API - server to server integrations (almost everything BM provides)
 3. Meta API - getting info about available OCAPI resources
 
-OCAPI API Explorer
+## OCAPI API Explorer
 -testing tool
 -documentation tool
 
-SHOP API application
+## APPLICATIONS
+### SHOP API application
 1. Endless Aisle
 2. Customer Service Center
 3. Pinterest Buyable Pinds
 4. Mobile shopping applications
 
-DATA API applications
+### DATA API applications
 1. Business Manager
 2. CMS/ERP/PIM/CRM, server to server integrations
 3. Continuous Integration
 
-OCAPI Resources
 
-
-Syntax
+## Syntax
  production base url: https://host/dw/api_type/
  other instances base URL: https://instance-client.demandware.net/s/site_id/dw/api-type/
 
@@ -30,3 +33,21 @@ Syntax
 *host* is the production site host name
 *instance-client* is usually the subdomain for the staging, dev, or sandbox instance
 *site_id* is the identifier of the site
+
+## Extended URL Syntax
+
+version identifier format: `vYEAR_RELEASE`
+
+* base_url/version_id/resource_type - multiple resources
+* base_url/version_id/resource_type/identifier - individual resource
+* base_url/version_id/resource_type/action - executes a specific action for a resource
+
+## METHODS
+
+* GET
+* HEAD - returns headers
+* DELETE
+* PUT - create, update or replace (not available on production or staging, unless done with an override)
+* PATCH - partial resource update
+* POST
+* OPTIONS - returns available operations
