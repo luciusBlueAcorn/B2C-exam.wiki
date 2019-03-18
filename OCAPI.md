@@ -51,3 +51,8 @@ version identifier format: `vYEAR_RELEASE`
 * PATCH - partial resource update
 * POST
 * OPTIONS - returns available operations
+
+## LOCALIZATION
+
+provide **parameter** "locale" or **header** "Accept-Language"
+
