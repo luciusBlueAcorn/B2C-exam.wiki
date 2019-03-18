@@ -1,0 +1,1 @@
+1. Given a development Task, create ISML templates that use the following ISML functionality: local include, remote include, modules, and components
