@@ -8,6 +8,6 @@ The purpose of this wiki is largely my own attempt to find answers to the Exam G
 
 That said, **do not take them for gospel**. This notes in this wiki are not meant to provide a full picture.
 
-What would probably be most to your benefit is to refer to the included *documentation* links on each page. Those should steer you in the right direction.
+What would probably be most to your benefit is to refer to the included **documentation** links on each page. Those should steer you in the right direction.
 
 Happy Trails
