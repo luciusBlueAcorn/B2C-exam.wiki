@@ -1,5 +1,4 @@
-# Given a development Task, create ISML templates that use the following ISML functionality: local include, remote include, modules, and components
-
+## Docs
 [isinclude docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/ISML/isinclude.html)
 
 ## Local include
