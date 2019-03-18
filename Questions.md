@@ -1,5 +1,46 @@
+# ENVIRONMENT SETUP
+
+1. Given a sandbox instance and Eclipse IDE, install UX Studio and upload code to the sandbox environment
+
+2. Given a sandbox instance and data import files, import files using Business Manager Import / Export modules
+
+3. Given the code for a storefront site, add the correct sequence of cartridge names to the provided cartridge path
+
+4. Given a sandbox instance and UX Studio connection, troubleshoot file synchronization issues between UX Studio and the sandbox environment
+
+# DIGITAL ARCHITECTURE
+
+1. Given a Business Manager task, work with the product data model to manager product, their categorization, and associated inventory
+
+2. Given a configuration task, use Business Manager to work with storefront data to complete a storefront order
+
+3. Given a configuration task, use Business Manager to work with Content Assets, Content Slots and Content Folders
+
+# DATA MANAGEMENT / BUSINESS MANAGER USAGE
+
+1. Given a 
+
+
+# APPLICATION DEVELOPMENT
+
 1. Given a development Task, create [ISML](https://documentation.b2c.commercecloud.salesforce.com/DOC2/index.jsp?topic=%2Fcom.demandware.dochelp%2FSiteDevelopment%2FSteppingThroughaScript.html) templates that use the following ISML functionality: [local include](https://github.com/luciusBlueAcorn/B2C-exam/wiki/-isinclude---), [remote include](https://github.com/luciusBlueAcorn/B2C-exam/wiki/-isinclude---), [modules](https://github.com/luciusBlueAcorn/B2C-exam/wiki/-ismodule---), and [components](https://github.com/luciusBlueAcorn/B2C-exam/wiki/iscomponent)
 
 2. [Configure](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Configuring-a-Script-Debugging-Session) and use the debugger to inspect [script](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Running-the-Script-Debugger) and [pipeline](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Debugging-Pipelines) functions
 
 3. Given a requirement, create a Javascript controller that leverages a script and renders a template/JSON
+
+4. Given a coding scenario, modify a Javascript controller to alter the control logic
+
+5. Given a requirement, modify the appearance of a form, add validation and CSRF protection, and use bindings to process fields
+
+6. Given localization requirements, implement and enhance templates, form definitions, static files, properties files, and persistent object attributes to ensure that localized pages are displayed as expected
+
+7. Given a logging task, write code that logs non-sensitive data to custom log files with different log levels
+
+8. Given a requirement and a simple service specification, integrate and deploy using Service framework
+
+9. Given a use case, extend functionality with a hook that is not previously defined in hooks.json
+
+10. Given code that violates documented best practices, identify the issues and modify the code to conform to best practices including performance and scalability
+
+11. Given a business requirement, use OCAPI Shop and Data APIs to enable interoperability with an external system
