@@ -1,6 +1,6 @@
 # ENVIRONMENT SETUP
 
-1. Given a sandbox instance and Eclipse IDE, install UX Studio and upload code to the sandbox environment
+1. Given a sandbox instance and Eclipse IDE, [install](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/InstallUXStudio.html?resultof=%22%69%6e%73%74%61%6c%6c%22%20%22%69%6e%73%74%61%6c%22%20%22%75%78%22%20) UX Studio and [upload](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/ConnectingtoaServer.html) code to the sandbox environment
 
 2. Given a sandbox instance and data import files, import files using Business Manager Import / Export modules
 
