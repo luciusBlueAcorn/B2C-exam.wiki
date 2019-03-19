@@ -113,8 +113,16 @@ body
   return new Status(Status.OK);
  }
 
+  function modifyGETResponse(customer, customerResponse) {
+    customerResponse.c_myString = "howdy";
+    return new Status(Status.OK);
+  }
+
 exports.beforePATCH = beforePatchCustomer;
+exports.modifyGETResponse = modifyGETResponse;
 ```
+
+**NOTE** OCAPI custom parameter syntax is `c_customParam`;
 
 
 
