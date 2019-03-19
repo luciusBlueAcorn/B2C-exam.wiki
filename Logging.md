@@ -5,6 +5,10 @@
 
 * Log levels: fatal, Error, Warn, Info, Debug
 
+* enable ustom logging `Administration > Operations > Custom Log Settings`
+* check out those tasty files @ `Administration > Site Development > Development Setup`
+  * in the webDAV access section click the `Log files` link
+
 ## Creating categories
 
 * heierarchical logging
@@ -30,4 +34,5 @@ logToFileLib.error('ArchiveAndDeleteOldFiles.ds: Deleting old archive or log fil
 logToFileLib.debug('1. Line Item {0} with Tax Class {1} and Tax Rate {2}', lineItem.lineItemText, lineItem.taxClassID, lineItem.taxRate);
 ```
 
+*when you call the method `getLogger(fileNamePrefix, category)` the first time a log file is created in the usual log directory `log/`
   
