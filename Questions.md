@@ -33,7 +33,7 @@
 
 5. Given a requirement, modify the appearance of a [form](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Forms), add validation and CSRF protection, and use bindings to process fields
 
-6. Given localization requirements, implement and enhance templates, [form definitions](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Forms), static files, properties files, and persistent object attributes to ensure that localized pages are displayed as expected
+6. Given localization requirements, implement and enhance templates, [form definitions](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Forms), [static files](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Forms#localizing), [properties files](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Forms#localizing), and persistent object attributes to ensure that localized pages are displayed as expected
 
 7. Given a logging task, write code that logs non-sensitive data to custom log files with different log levels
 
