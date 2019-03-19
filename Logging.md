@@ -1,0 +1,33 @@
+# Docs
+[docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/ScriptProgramming/ConfiguringCustomLoggingCategories.html)
+
+# About
+
+* Log levels: fatal, Error, Warn, Info, Debug
+
+## Creating categories
+
+* heierarchical logging
+  * ie. product.feed would also log to product category
+
+1. Select Administration > Operations > Custom Log Settings
+2. configure:
+  a. category name
+  b. log level
+  c. click add
+  d. check active
+3. set custom log targets
+  a. enter email address for fatal
+  b. select log levels that are written to files
+  c. view log messages in Log Center or Request Log Viewer in Storefront Toolkit
+
+## Adding Logging to Scripts
+
+```
+var logToFileLib : Log = Logger.getLogger("ArchiveAndDeleteOldFiles");
+logToFileLib.info('ArchiveAndDeleteOldFiles.ds: Deleting old archive or log file "' + archiveFile.fullPath + '".');
+logToFileLib.error('ArchiveAndDeleteOldFiles.ds: Deleting old archive or log file "' + archiveFile.fullPath + '" failed! ('+e+')');
+logToFileLib.debug('1. Line Item {0} with Tax Class {1} and Tax Rate {2}', lineItem.lineItemText, lineItem.taxClassID, lineItem.taxRate);
+```
+
+  
