@@ -35,7 +35,7 @@
 
 6. Given localization requirements, implement and enhance templates, [form definitions](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Forms), [static files](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Forms#localizing), [properties files](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Forms#localizing), and persistent object attributes to ensure that localized pages are displayed as expected
 
-7. Given a logging task, write code that logs non-sensitive data to custom log files with different log levels
+7. Given a logging task, write code that logs non-sensitive data to [custom log files](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Logging) with different log levels
 
 8. Given a requirement and a simple service specification, integrate and deploy using Service framework
 
