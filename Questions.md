@@ -39,7 +39,7 @@
 
 8. Given a requirement and a simple service specification, integrate and deploy using Service framework
 
-9. Given a use case, extend functionality with a hook that is not previously defined in hooks.json
+9. Given a use case, extend functionality with a [hook](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Hooks) that is not previously defined in hooks.json
 
 10. Given code that violates documented best practices, identify the issues and modify the code to conform to best practices including performance and scalability
 
