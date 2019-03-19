@@ -1,1 +1,1 @@
-Welcome to the B2C-exam wiki!
+[Questions](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Questions)
