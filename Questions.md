@@ -18,7 +18,21 @@
 
 # DATA MANAGEMENT / BUSINESS MANAGER USAGE
 
-1. Given a 
+1. Given a Business requirement, modify site search preferences and settings to enable searching for a specified product attribute
+
+2. Given a business requirement, create a new search refinement definition that can be used on the storefront
+
+3. Given existing code and a sandbox instance, enable and access logging category in Business Manager
+
+4. Given business requirements, pass data to a downstream system; extend the storefront to expose a new attribute on an existing system object type
+
+5. Given business requirements, create a custom object type to store a custom data type
+
+6. Given business requirements, create a custom object type to store a custom data type
+
+7. Given a performance issue and sample code, determine the faulty cache configuration and identify the cause
+
+8. Given a specification and a sandbox instance, configure OCAPI permission for Data and Shop APIs
 
 
 # APPLICATION DEVELOPMENT
