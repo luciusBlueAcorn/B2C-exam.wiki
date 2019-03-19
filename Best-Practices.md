@@ -1,0 +1,30 @@
+## Controllers
+
+Only require modules when you need them, not at the top of a module
+
+## <iscache />
+
+Caching statements are placed at the beginning of a template
+
+## <iscomment />
+
+include an initial comment that describes the purpose, the requirements and the effect of a template from both a business point of view and a tech point of view
+
+
+## <isinclude />
+
+add includes that affect the whole page to the top of the template
+
+## Continuous Integration
+
+[docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/WhitePaper/ContinuousIntegration.html?cp=0_5_23)
+
+* use with a combo of automated unit tests to improve software dev quality
+
+* use a server to implement continuous quality control processes - integration tests, static and dynamic tests, measure and profile performance, extract and format documentation from the source code
+
+* continuous delivery - short dev cycles
+
+* continuous deployment - relies on automatic tests and auto deploys
+
+
