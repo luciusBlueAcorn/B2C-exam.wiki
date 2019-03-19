@@ -1,0 +1,117 @@
+## Docs
+[docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/WorkingWithControllers.html)
+
+## About
+
+* a server-side script that handles storefront requests
+
+* manage flow of app
+
+* create instances of models and views that process requests and generate responses
+
+* Two flavors: **SFRA** **SGJC**
+
+## SFRA Controllers
+
+### About
+
+* Server side
+
+* create ViewModels to process each request as a route and generate a response
+
+* route syntax : `controller-function`
+  * example `https://localhost/on/demandware.store/Sites-RefArch-Site/default/Hello-World`
+
+* .ds or .js
+
+* located in controllers folder
+
+### Example
+
+```
+'use strict';
+
+var server = require('server');
+var cache = require('*/cartridge/scripts/middleware/cache');
+
+server.get('World', cache.applyDefaultCache, function (req, res, next) {
+    res.render('mytemplate', {
+    	Message: 'Howdy!'
+    });;
+    next();
+});
+
+module.exports = server.exports();
+```
+
+### Debugging
+
+JS errors logged in the `customerror_* log` files
+
+## Customizing
+
+[customizing controllers docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/index.jsp?topic=%2Fcom.demandware.dochelp%2FSFRA%2FSFRAControllers.html)
+
+### Override
+
+If you want to avoid executing the middleware of the controller
+
+### Extend
+
+Inexpensive middleware
+
+### To Extend or Override
+
+use `module.superModule` to import functionality, then override or add (extend) to it
+
+### EXTEND EXAMPLE SFRA
+
+```
+// Product.js
+
+'use strict';
+
+var server = require('server');
+var page = module.superModule;
+server.extend(page);
+
+server.append('Show', function (req, res, next) {
+    var viewData = res.getViewData();
+    viewData.product.reviews = [{
+      text: 'not enough sauce',
+      rating: 0
+    }]
+
+    res.setViewData(viewData);
+    next();
+});
+
+module.exports = server.exports();
+```
+
+`module.superModule` inherits the functionality found from the next Product.js found to the right of this cartridge
+
+`server.extend` adds the routes found by `module.superModule`
+
+`server.append` then modifies the Show route, by adding our addition of properties to the `viewData`. Whatever the original middleware for the Show route still happens + the additional step we just defined
+
+**NOTE** We usually use append to customize the ViewData object. But WARNING this could lead to executing a controller twice.
+
+## SGJC Controller example
+
+```
+'use strict';
+
+/**
+ * @module controllers/BMCustomFeeds
+ */
+
+var boguard = require('bc_library/cartridge/scripts/boguard');
+var ISML = require('dw/template/ISML');
+
+function start() {
+    ISML.renderTemplate('feeds/configurefeeds.isml');
+}
+
+exports.Start = boguard.ensure(['get'], start);
+```
