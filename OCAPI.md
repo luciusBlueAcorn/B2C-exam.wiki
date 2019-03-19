@@ -101,6 +101,20 @@ body
   "script": "./hooks/customer_hooks.js"
 }
 ```
+  * path is relative
+  * example in `./hooks/customer_hooks.js`
+  * fires when a PATCH HTTPS call is made to `{{shop_url}}/customers/{{customer_id}}`
+  * check api docs for SHOP for available OCAPI hooks and parameters
+```
+ function beforePatchCustomer(customer, customerInput) {
+  // can contact an eternal system here
+  // or check a field, for example
+  // or change an input, for example
+  return new Status(Status.OK);
+ }
+
+exports.beforePATCH = beforePatchCustomer;
+```
 
 
 
