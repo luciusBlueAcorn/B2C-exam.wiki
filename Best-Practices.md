@@ -2,16 +2,16 @@
 
 Only require modules when you need them, not at the top of a module
 
-## <iscache />
+## iscache
 
 Caching statements are placed at the beginning of a template
 
-## <iscomment />
+## iscomment
 
 include an initial comment that describes the purpose, the requirements and the effect of a template from both a business point of view and a tech point of view
 
 
-## <isinclude />
+## isinclude
 
 add includes that affect the whole page to the top of the template
 
