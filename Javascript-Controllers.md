@@ -36,7 +36,7 @@ var cache = require('*/cartridge/scripts/middleware/cache');
 
 server.get('World', cache.applyDefaultCache, function (req, res, next) {
     res.render('mytemplate', {
-    	Message: 'Howdy!'
+    	myparam: 'Howdy!'
     });;
     next();
 });
@@ -110,8 +110,13 @@ var boguard = require('bc_library/cartridge/scripts/boguard');
 var ISML = require('dw/template/ISML');
 
 function start() {
-    ISML.renderTemplate('feeds/configurefeeds.isml');
+    ISML.renderTemplate('feeds/configurefeeds.isml',
+    {
+     myParam: 'Howdy'
+    );
 }
 
 exports.Start = boguard.ensure(['get'], start);
 ```
+
+**NOTE** by passing JSON with myParam, myParam will be loaded on a hashmap named `pdict` as `${pdict.myParam}`
