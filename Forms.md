@@ -11,9 +11,101 @@
 * use a form definition for localization
 * use the form template for styling
 
+## Localizing
+
+### changing structure
+
+* same form name, different structure or field for different locales
+
+**Folder Structure**
+
+* in cartridge folder
+
+```
+forms
+	default
+		billingaddress.xml
+	it_IT
+		billingaddress.xml
+	ja_JP
+	billingaddress.xml
+```
+
+### Localizing Resources
+
+* example
+
+` ${Resource.msg('label.input.login.email', 'login', null)}`
+
+English points to `app_storefront_base/cartridge/templates/resources/login.properties`
+
+`label.input.login.email=Email`
+
+French points to `app_storefront_base/cartridge/templates/resources/login_fr_FR.properties`
+
+`label.input.login.email=E-mail`
+
+## localizing Static files
+
+* structure
+
+```
+/cartridges
+  /static
+    /default
+       /css
+       /images
+   /fr
+      /css
+     /images
+```
+
 ## Add Validation and CSRF protection
 
+### by attribute
+
+```
+<field formid="email" label="contactus.email.label" type="string" mandatory="true" regexp="^[\w.%+-]+@[\w.-]+\.[\w]{2,6}$" max-length="50"/>
+```
+
+**mandatory** requires the field
+**regex** determines the content
+
+### by function
+
+```
+<field formid="password"
+       label="label.password"
+       type="string"
+       range-error="resource.customerpassword"
+       validation="${require('~/cartridge/scripts/forms/my_custom_script.ds').my_custom_validation(formfield);}"
+```
+
+### CSRF
+
+* Cross-Site Request Forgery protection
+
+* use csrfProtection.validateAjaxRequest
+
+* example:
+
+```
+server.post(
+    'Login',
+    server.middleware.https,
+    csrfProtection.validateAjaxRequest,
+    function (req, res, next) {
+        var data = res.getViewData();
+        if (data && data.csrfError) {
+            res.json();
+            return next();
+        }
+);
+```
+
 ## Use bindings to process fields
+
+
 
 ## Form Definition
 
@@ -32,14 +124,9 @@ example:
 </form>
 ```
 
-### SFRA Form Example
+### SFRA Form Controller Example
 
 ```
-/**
- * A simple form controller.
- *
- */
-
 'use strict';
 var server = require('server');
 var URLUtils = require('dw/web/URLUtils');
@@ -128,4 +215,37 @@ module.exports = server.exports();
 <p>Nice to meet you, ${pdict.nickname}.</p>
 </body>
 </html>
+```
+
+### SGJC Form Controller Example
+
+```
+'use strict';
+
+var app = require('app_storefront_controllers/cartridge/scripts/app');
+var guard = require('app_storefront_controllers/cartridge/scripts/guard');
+var ISML = require('dw/template/ISML');
+var URLUtils = require('dw/web/URLUtils');
+
+function start() {
+	app.getView({
+	    ContinueURL: URLUtils.https('HelloForm-HandleForm')
+	    }).render('helloform');
+}
+
+function handleForm() {
+    app.getForm('helloform').handleAction({
+        cancel: function () {
+            app.getForm('helloform').clear();
+            response.redirect(URLUtils.https('Home-Show'));
+        },
+        submit: function () {
+        	app.getView().render('helloformresult');
+        }
+    });
+}
+
+/** Shows the template page. */
+exports.Start = guard.ensure(['get'], start);
+exports.HandleForm = guard.ensure(['post'], handleForm);
 ```
