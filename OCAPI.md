@@ -1,3 +1,10 @@
+## Resources
+
+[Docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/OCAPI/19.3/usage/OpenCommerceAPI.html?cp=0_12)
+
+[webinar](https://xchange.demandware.com/docs/DOC-50839)
+
+
 ## About
 
 RESTful API
