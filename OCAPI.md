@@ -16,8 +16,9 @@ RESTful API
 3. Meta API - getting info about available OCAPI resources
 
 ## OCAPI API Explorer
--testing tool
--documentation tool
+*testing tool
+
+*documentation tool
 
 ## APPLICATIONS
 ### SHOP API application
