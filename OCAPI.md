@@ -83,5 +83,25 @@ body
 
 * CLient ID needed for all Calls - available in the sandbox, need to create your own on primary instances
 
-Administration > Site Dev > Open Commerce API Settings
+`Administration > Site Dev > Open Commerce API Settings`
 * configure access to resources on Shop or Data for clients
+* can configure caching time
+
+## CUSTOMIZATION
+
+### HOOKS
+
+* called before or after the HTTP method execution
+* defined in hooks.json
+  * `catridges > scripts > hooks.json`
+  * example : 
+```
+{
+  "name": "dw.ocapi.shop.customer.beforePATCH",
+  "script": "./hooks/customer_hooks.js"
+}
+```
+
+
+
+
