@@ -27,9 +27,9 @@
 
 2. [Configure](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Configuring-a-Script-Debugging-Session) and use the debugger to inspect [script](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Running-the-Script-Debugger) and [pipeline](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Debugging-Pipelines) functions
 
-3. Given a requirement, create a Javascript controller that leverages a script and renders a template/JSON
+3. Given a requirement, create a Javascript [controller](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Javascript-Controllers) that leverages a script and renders a template/JSON
 
-4. Given a coding scenario, modify a Javascript controller to alter the control logic
+4. Given a coding scenario, modify a Javascript controller to [alter](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Javascript-Controllers) the control logic
 
 5. Given a requirement, modify the appearance of a form, add validation and CSRF protection, and use bindings to process fields
 
