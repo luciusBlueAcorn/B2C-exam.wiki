@@ -105,7 +105,20 @@ server.post(
 
 ## Use bindings to process fields
 
+[docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/Forms/ObjectBindingwithForms.html?cp=0_5_9_1_1)
+```
+<group formid="customer">
+	<field formid="firstname" label="forms.profile.001" type="string" mandatory="true" binding="firstName" max-length="50"/>
+</group>
+```
 
+* `firstname` field is bound to `firstName` property in business object
+
+* in ISML:
+
+`<isinputfield formfield="${pdict.CurrentForms.profile.customer.firstname}" type="input">`
+
+* in the background when the user changes the input field value and submits the page, the the Forms Framework use the UpdateObjectWithForm pipelet to copy the values in the form instance to the corresponding business object using the same binding object
 
 ## Form Definition
 
