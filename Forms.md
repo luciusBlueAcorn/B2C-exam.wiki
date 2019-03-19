@@ -8,7 +8,8 @@
 
 ## Modify the appearance
 
-* use a form definition
+* use a form definition for localization
+* use the form template for styling
 
 ## Add Validation and CSRF protection
 
@@ -31,7 +32,7 @@ example:
 </form>
 ```
 
-## SFRA Form Example
+### SFRA Form Example
 
 ```
 /**
@@ -45,7 +46,7 @@ var URLUtils = require('dw/web/URLUtils');
 
 server.get(
  'Start', server.middleware.http, function (req, res, next) {
-    var actionUrl = URLUtils.url('SFRAFormResult-Show'); //sets the route to call for the form submit action
+    var actionUrl = URLUtils.url('SFRAFormResult-Show');
  var SFRAhelloform = server.forms.getForm('SFRAFormDef');
  SFRAhelloform.clear();
 
@@ -63,8 +64,9 @@ module.exports = server.exports();
 * `actionUrl` sets the route to call for the form submit action
   * connected in form def by `<action formid="submit" />`
   * connected in the form template by `<form action="${pdict.actionUrl}" method="POST">`
+  * points to the Form Result controller `server.post('Show', ....`
 
-## SFRA Form Template example
+### SFRA Form Template example
 ```
 var assets = require('*/cartridge/scripts/assets.js');
 assets.addCss('/css/helloform.css'); 
@@ -88,4 +90,42 @@ assets.addJs('/js/helloform.js'); </isscript>--->
 		<button type="submit" class="btn btn-block btn-primary">Cancel</button>
 	</form>
 </div>
+```
+
+### SFRA Form Result
+
+```
+'use strict';
+var server = require('server');
+var URLUtils = require('dw/web/URLUtils');
+
+
+server.post('Show', server.middleware.http,
+  function(req, res, next) {
+
+  var nickname = req.form.nickname;
+
+  res.render('SFRAResultTemplate', {
+    nickname : nickname});
+   next();
+  });
+
+module.exports = server.exports();
+```
+
+* after the form is submitted, form data is available as part of `req.form`
+* res.render points to the form result ISML template
+
+### Form Result Template
+
+```
+<<!--- TEMPLATENAME: SFRAResultTemplate.isml --->
+<iscontent type="text/html" charset="UTF-8" compact="true" />
+<!doctype html>
+<head></head>
+<body>
+<h1>Hello World Form Result</h1>
+<p>Nice to meet you, ${pdict.nickname}.</p>
+</body>
+</html>
 ```
