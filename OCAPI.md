@@ -122,7 +122,8 @@ exports.beforePATCH = beforePatchCustomer;
 exports.modifyGETResponse = modifyGETResponse;
 ```
 
-**NOTE** OCAPI custom parameter syntax is `c_customParam`;
+**NOTE** OCAPI custom parameter syntax is `c_customParam`
+**NOTE** custom attributes can be added on the fly
 
 
 
