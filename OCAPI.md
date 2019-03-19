@@ -67,3 +67,21 @@ after authentication, you get a token
 used in cases where JWT does not fit
 1. Data API for server to server communication
 2. Shop API or Data API when Business Manager user interacts with the system
+
+*request a token, lasts for 30 min, use token in further requests as `Authorization` in header
+
+**To get a biz manager token**
+header
+*user
+*password
+*(encoded in base64)
+
+body
+*grant_type 
+
+## CONFIGURATION
+
+* CLient ID needed for all Calls - available in the sandbox, need to create your own on primary instances
+
+Administration > Site Dev > Open Commerce API Settings
+* configure access to resources on Shop or Data for clients
