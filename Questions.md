@@ -1,3 +1,25 @@
+# CONCEPTS
+
+1. Has knowledge of how the elements of a B2C Commerce Digital site interact
+
+2. Can create cartridges to add reusable functionality to a site
+
+3. Can describe the behavior of pipelines in existing sites or LINK cartridges
+
+4. Can create and troubleshoot Javascript Controllers to add business logic to a site
+
+5. Can create reusable code using ISML Templates
+
+6. Can use Digital Script API packages to manipulate site elements
+
+7. Can use the Forms Framework to control the validation, rendering, and storing of consumer-entered values
+
+8. Can create and manage jobs using the job scheduler
+
+9. Can use Open Commerce APIs and Web Services
+
+10. Can use appropriate techniques to troubleshoot issues with site code or site configuration as well as optimize site performance
+
 # ENVIRONMENT SETUP
 
 1. Given a sandbox instance and Eclipse IDE, [install](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/InstallUXStudio.html?resultof=%22%69%6e%73%74%61%6c%6c%22%20%22%69%6e%73%74%61%6c%22%20%22%75%78%22%20) UX Studio and [upload](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/ConnectingtoaServer.html) code to the sandbox environment
