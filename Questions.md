@@ -10,7 +10,7 @@
 
 # DIGITAL ARCHITECTURE
 
-1. Given a Business Manager task, work with the product data model to manager product, their categorization, and associated inventory
+1. Given a Business Manager task, work with the product data model to [manage](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Manage-Product) product, their categorization, and associated inventory
 
 2. Given a configuration task, use Business Manager to work with storefront data to complete a storefront order
 
