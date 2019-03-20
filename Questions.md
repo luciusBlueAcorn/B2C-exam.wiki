@@ -12,7 +12,7 @@
 
 1. Given a Business Manager task, work with the product data model to [manage](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Manage-Product) product, their categorization, and associated inventory
 
-2. Given a configuration task, use Business Manager to work with storefront data to complete a storefront order
+2. Given a configuration task, use Business Manager to work with storefront data to [complete](https://documentation.b2c.commercecloud.salesforce.com/DOC2/index.jsp?topic=%2Fcom.demandware.dochelp%2FProducts%2FAssigningproductstoacategory.html) a storefront order
 
 3. Given a configuration task, use Business Manager to work with Content Assets, Content Slots and Content Folders
 
