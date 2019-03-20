@@ -30,3 +30,6 @@ For more ways to drill this info, please consider watching these videos on the [
 * Commerce Cloud Digital Architecture Overview
 
 * Developing with Commerce Cloud Storefront Reference Architecture
+
+These [flashcards](https://quizlet.com/223253510/demandware-flash-cards/) may be helpful
+
