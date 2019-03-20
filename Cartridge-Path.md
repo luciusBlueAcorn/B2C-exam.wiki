@@ -1,6 +1,7 @@
 # Docs
 
-[docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SFRA/ConfiguringTheSFRACartridgePath.html Submit )
+[docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SFRA/ConfiguringTheSFRACartridgePath.html)
+
 `Developing for Digital 1 2017 pg 18`
 
 # How to Configure
