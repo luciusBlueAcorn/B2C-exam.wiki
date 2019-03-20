@@ -5,7 +5,7 @@
 
 * Log levels: fatal, Error, Warn, Info, Debug
 
-* enable ustom logging `Administration > Operations > Custom Log Settings`
+* enable custom logging `Administration > Operations > Custom Log Settings`
 * check out those tasty files @ `Administration > Site Development > Development Setup`
   * in the webDAV access section click the `Log files` link
 * [log files](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/UnderstandingLogFiles.html?cp=0_5_20)
