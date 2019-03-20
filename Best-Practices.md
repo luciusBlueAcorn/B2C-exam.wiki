@@ -27,4 +27,7 @@ add includes that affect the whole page to the top of the template
 
 * continuous deployment - relies on automatic tests and auto deploys
 
+## Search Indexes
+
+confine your searchable attributes to the minimum number necessary for customer searches. Searchable attributes contribute greatly to the size of search indexes
 
