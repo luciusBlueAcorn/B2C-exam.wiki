@@ -49,7 +49,7 @@ Can create reusable code using ISML Templates
 
 ## Reusable Code
 
-* <isinclude> 
-* <isdecorate>
-* <ismodule>
-* <iscomponent>
+* [isinclude](https://github.com/luciusBlueAcorn/B2C-exam/wiki/-isinclude---)
+* `<isdecorate>`
+* [ismodule](https://github.com/luciusBlueAcorn/B2C-exam/wiki/-ismodule---)
+* [iscomponent](https://github.com/luciusBlueAcorn/B2C-exam/wiki/iscomponent)
