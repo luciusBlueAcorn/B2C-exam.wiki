@@ -1,3 +1,8 @@
+# Prompts
+* Given existing code and a sandbox instance, enable and access logging category in Business Manager
+
+* Given a logging task, write code that logs non-sensitive data to custom log files with different log levels
+
 # Docs
 [docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/ScriptProgramming/ConfiguringCustomLoggingCategories.html)
 
