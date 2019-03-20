@@ -4,9 +4,9 @@
 
 2. Given a sandbox instance and data import files, import files using Business Manager Import / Export modules
 
-3. Given the code for a storefront site, add the correct sequence of cartridge names to the provided cartridge path
+3. Given the code for a storefront site, add the correct sequence of cartridge names to the provided [cartridge path](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Cartridge-Path)
 
-4. Given a sandbox instance and UX Studio connection, troubleshoot file synchronization issues between UX Studio and the sandbox environment
+4. Given a sandbox instance and UX Studio connection, [troubleshoot](https://github.com/luciusBlueAcorn/B2C-exam/wiki/File-Sync-Issues) file synchronization issues between UX Studio and the sandbox environment
 
 # DIGITAL ARCHITECTURE
 
