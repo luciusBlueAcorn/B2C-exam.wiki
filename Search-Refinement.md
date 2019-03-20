@@ -1,3 +1,6 @@
+# Prompt
+Given a Business requirement, modify site search preferences and settings to enable searching for a specified product attribute
+
 # Docs
 [search refinement docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SearchandNavigation/SearchRefinement.html?resultof=%22%73%65%61%72%63%68%22%20%22%72%65%66%69%6e%65%6d%65%6e%74%22%20%22%72%65%66%69%6e%22%20)
 
