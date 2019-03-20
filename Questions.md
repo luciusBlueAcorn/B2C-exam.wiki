@@ -14,7 +14,7 @@
 
 2. Given a configuration task, use Business Manager to work with storefront data to [complete](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/Ordering/ManagingOrders.html) a storefront order
 
-3. Given a configuration task, use Business Manager to work with Content Assets, Content Slots and Content Folders
+3. Given a configuration task, use Business Manager to work with [Content Assets](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/Content/WorkingwithContentAssets.html), [Content Slots](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/Content/WorkingWithSlotConfigurations.html) and Content [Folders](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/Content/CreatingaLibraryFolder.html?resultof=%22%46%6f%6c%64%65%72%22%20%22%66%6f%6c%64%65%72%22%20)
 
 # DATA MANAGEMENT / BUSINESS MANAGER USAGE
 
