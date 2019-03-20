@@ -2,7 +2,7 @@
 
 1. Has knowledge of how the [elements](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Elements-of-a-B2C-Commerce-Site) of a B2C Commerce Digital site interact
 
-2. Can create cartridges to add reusable functionality to a site
+2. Can create [cartridges](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Questions) to add reusable functionality to a site
 
 3. Can describe the behavior of pipelines in existing sites or LINK cartridges
 
