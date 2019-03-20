@@ -6,6 +6,8 @@ Only require modules when you need them, not at the top of a module
 
 Caching statements are placed at the beginning of a template
 
+disable caching on sandboxes, development and staging environments. production is always on by default
+
 ## iscomment
 
 include an initial comment that describes the purpose, the requirements and the effect of a template from both a business point of view and a tech point of view
