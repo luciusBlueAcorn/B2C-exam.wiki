@@ -4,11 +4,11 @@
 
 2. Can create [cartridges](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Questions) to add reusable functionality to a site
 
-3. Can describe the behavior of pipelines in existing sites or LINK cartridges
+3. Can describe the behavior of [pipelines](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Pipelines) in existing sites or LINK cartridges
 
 4. Can create and troubleshoot Javascript [Controllers](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Javascript-Controllers) to add business logic to a site
 
-5. Can create reusable code using ISML Templates
+5. Can create reusable code using [ISML](https://github.com/luciusBlueAcorn/B2C-exam/wiki/ISML-Templates) Templates
 
 6. Can use Digital Script API packages to manipulate site elements
 
