@@ -1,5 +1,14 @@
+# PROMPTS
+
+* Can create and troubleshoot Javascript Controllers to add business logic to a site
+
+* Given a requirement, create a Javascript controller that leverages a script and renders a template/JSON
+
+* Given a coding scenario, modify a Javascript controller to alter the control logic
+
 ## Docs
 [docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/WorkingWithControllers.html)
+
 
 ## About
 
