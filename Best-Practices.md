@@ -8,7 +8,7 @@ Caching statements are placed at the beginning of a template
 
 disable caching on sandboxes, development and staging environments. production is always on by default
 
-the **varby** param should only be used on pages that a personalized page (like a product page with multiple variations that may change due to the user group)
+the **varby** param should only be used on personalized pages (like a product page with multiple variations that may change due to the user group)
 
 ## iscomment
 
