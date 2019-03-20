@@ -2,7 +2,7 @@
 
 1. Given a sandbox instance and Eclipse IDE, [install](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/InstallUXStudio.html?resultof=%22%69%6e%73%74%61%6c%6c%22%20%22%69%6e%73%74%61%6c%22%20%22%75%78%22%20) UX Studio and [upload](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/ConnectingtoaServer.html) code to the sandbox environment
 
-2. Given a sandbox instance and data import files, import files using Business Manager Import / Export modules
+2. Given a sandbox instance and data import files, import files using Business Manager [Import / Export](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Business-Manager-import---export) modules
 
 3. Given the code for a storefront site, add the correct sequence of cartridge names to the provided [cartridge path](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Cartridge-Path)
 
