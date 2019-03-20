@@ -13,3 +13,20 @@ What would probably be most to your benefit is to refer to the included **docume
 Happy Trails
 
 [The goods](https://github.com/luciusBlueAcorn/B2C-exam/wiki/ALL-THE-GOODIES)
+
+
+## ps.
+
+Also check out the documents attached to this code base for the official **Exam Study Guide**, the **Developer Student Guide**, and a **cliff note pdf** created by Mike Tay.
+
+**You're gonna want to get a sandbox to play around in ASAP**
+
+For more ways to drill this info, please consider watching these videos on the [demand ware training site](https://demandwaretraining.docebosaas.com/)
+
+* Introduction to Commerce Cloud Business Manager
+
+* Cartridge and Commerce Cloud Storefront Reference Architecture
+
+* Commerce Cloud Digital Architecture Overview
+
+* Developing with Commerce Cloud Storefront Reference Architecture
