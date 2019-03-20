@@ -1,4 +1,4 @@
-Howdy partner!
+**Howdy partner!**
 
 You may have found yourself here in hopes of passing the B2C Commerce Developer Certification exam.
 
