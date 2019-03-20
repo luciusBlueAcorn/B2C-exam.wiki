@@ -12,4 +12,4 @@ What would probably be most to your benefit is to refer to the included **docume
 
 Happy Trails
 
-[Questions](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Questions)
+[The goods](https://github.com/luciusBlueAcorn/B2C-exam/wiki/ALL-THE-GOODIES)
