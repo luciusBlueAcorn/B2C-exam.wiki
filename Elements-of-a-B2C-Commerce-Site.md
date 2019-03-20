@@ -8,6 +8,7 @@ Has knowledge of how the elements of a B2C Commerce Digital site interact
 
 [Salesforce B2C Commerce](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/GettingStarted/Platformoverview.html?resultof=%22%72%65%61%6c%6d%22%20)
 
+`Developing for Digital 1 Module 1`
 
 ## POD
 
