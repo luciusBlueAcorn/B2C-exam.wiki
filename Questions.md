@@ -18,7 +18,7 @@
 
 # DATA MANAGEMENT / BUSINESS MANAGER USAGE
 
-1. Given a Business requirement, modify site search preferences and settings to enable searching for a specified product attribute
+1. Given a Business requirement, modify site search preferences and settings to [enable searching for a specified product attribute](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Search-Refinement)
 
 2. Given a business requirement, create a new search refinement definition that can be used on the storefront
 
