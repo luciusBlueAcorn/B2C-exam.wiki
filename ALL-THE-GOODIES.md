@@ -12,7 +12,7 @@
 
 6. Can use Digital Script API packages to manipulate site elements
 
-7. Can use the Forms Framework to control the validation, rendering, and storing of consumer-entered values
+7. Can use the [Forms](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Forms) Framework to control the validation, rendering, and storing of consumer-entered values
 
 8. Can create and manage jobs using the job scheduler
 
