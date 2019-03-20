@@ -1,6 +1,6 @@
 # CONCEPTS
 
-1. Has knowledge of how the elements of a B2C Commerce Digital site interact
+1. Has knowledge of how the [elements](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Elements-of-a-B2C-Commerce-Site) of a B2C Commerce Digital site interact
 
 2. Can create cartridges to add reusable functionality to a site
 
