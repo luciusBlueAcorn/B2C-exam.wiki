@@ -6,7 +6,7 @@
 
 3. Can describe the behavior of pipelines in existing sites or LINK cartridges
 
-4. Can create and troubleshoot Javascript Controllers to add business logic to a site
+4. Can create and troubleshoot Javascript [Controllers](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Javascript-Controllers) to add business logic to a site
 
 5. Can create reusable code using ISML Templates
 
