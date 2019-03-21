@@ -69,8 +69,11 @@ module.exports = server.exports();
 ### Res options
 
 `res.cacheExpirations` - sets cache expiration
+
 `res.render(templateName, data)` - outputs an ISML template back to the client and assigns data to the pdict
+
 `res.json(data)` - prints a JSON object back to the screen
+
 `res.setViewData(data)` - doesn't render anything, but sets the output object
 
 ### Debugging
