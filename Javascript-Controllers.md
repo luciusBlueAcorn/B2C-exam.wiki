@@ -90,7 +90,7 @@ If you want to avoid executing the middleware of the controller
 
 ### Extend
 
-Inexpensive middleware
+When you have inexpensive middleware
 
 ### To Extend or Override
 
@@ -128,6 +128,20 @@ module.exports = server.exports();
 `server.append` then modifies the Show route, by adding our addition of properties to the `viewData`. Whatever the original middleware for the Show route still happens + the additional step we just defined
 
 **NOTE** We usually use append to customize the ViewData object. But WARNING this could lead to executing a controller twice.
+
+### REPLACE example
+
+* If you are replacing some data of existing functionality, consider this bc of performance
+```
+var page = module.superModule;
+var server = require('server');
+server.extend(page);
+
+server.replace('Show', server.middleware.get, function(req, res, next) {
+  res.render('myNewTemplate');
+  next();
+});
+```
 
 ### using *
 
