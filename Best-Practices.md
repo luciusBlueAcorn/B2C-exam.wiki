@@ -10,6 +10,8 @@ disable caching on sandboxes, development and staging environments. production i
 
 the **varby** param should only be used on personalized pages (like a product page with multiple variations that may change due to the user group)
 
+when possible, handle caching in controller, not ISML
+
 ## iscomment
 
 include an initial comment that describes the purpose, the requirements and the effect of a template from both a business point of view and a tech point of view
