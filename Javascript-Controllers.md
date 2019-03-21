@@ -16,7 +16,9 @@
 
 * manage flow of app
 
-* create instances of models and views that process requests and generate responses
+* create instances of viewModels that process requests and generate responses
+
+* View Models request data from Digital, convert script API objects into pure JSON objects and apply business logic
 
 * Two flavors: **SFRA** **SGJC**
 
