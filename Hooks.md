@@ -1,3 +1,7 @@
+## Prompts
+
+* Given a use case, extend functionality with a hook that is not previously defined in hooks.json
+
 ## Docs
 [docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SFRA/SFRAHooks.html?resultof=%22%68%6f%6f%6b%73%22%20%22%68%6f%6f%6b%22%20)
 
