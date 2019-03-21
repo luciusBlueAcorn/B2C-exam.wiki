@@ -1,3 +1,9 @@
+## Prompts
+
+* Given a business requirement, use OCAPI Shop and Data APIs to enable interoperability with an external system
+
+* Can use Open Commerce APIs and Web Services
+
 ## Resources
 
 [Docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/OCAPI/19.3/usage/OpenCommerceAPI.html?cp=0_12)
