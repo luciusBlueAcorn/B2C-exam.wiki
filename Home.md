@@ -12,7 +12,7 @@ What would probably be most to your benefit is to refer to the included **docume
 
 Happy Trails
 
-[The Study Guide](https://github.com/luciusBlueAcorn/B2C-exam/wiki/ALL-THE-GOODIES)
+[The Study Guide](https://github.com/luciusBlueAcorn/B2C-exam/wiki/A-STUDY-GUIDE)
 
 
 ## ps.
