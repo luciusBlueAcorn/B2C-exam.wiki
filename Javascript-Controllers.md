@@ -120,6 +120,12 @@ module.exports = server.exports();
 
 **NOTE** We usually use append to customize the ViewData object. But WARNING this could lead to executing a controller twice.
 
+### using *
+
+the *prefix tells the system to find the file from the top of the cartridge list
+
+ex: `var base = require('*/cartridge/model/product/productBase');`
+
 ## SGJC Controller example
 
 ```
