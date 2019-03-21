@@ -15,9 +15,11 @@ Has knowledge of how the elements of a B2C Commerce Digital site interact
 a self contained DW Hardware cluster that spawns a large number of virtual customer instances in a multi-tier service environment
 
 * hosted in a third party data center
+  * data center hosts the eCDN (stores and serves all static content)
 
 * partitioned into REALMS, which are associated with a given customer
 
+* 3 Layers: Web(how info is presented, server, adapter, page cache), Application (business logic), Database(store info, handles data request)
 
 ## REALM
 
