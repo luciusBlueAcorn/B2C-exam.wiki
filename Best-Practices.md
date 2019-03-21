@@ -1,3 +1,7 @@
+## Prompts
+
+* Given code that violates documented best practices, identify the issues and modify the code to conform to best practices including performance and scalability
+
 ## Cartridges
 
 * Create unit tests for models
