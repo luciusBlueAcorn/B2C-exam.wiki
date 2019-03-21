@@ -87,11 +87,11 @@ Created directories:
 
 # Cartridge Path
 
-#PROMPT
+### PROMPT
 
 Given the code for a storefront site, add the correct sequence of cartridge names to the provided cartridge path
 
-#Docs
+### Docs
 [docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SFRA/ConfiguringTheSFRACartridgePath.html)
 
 `Developing for Digital 1 2017 pg 18`
