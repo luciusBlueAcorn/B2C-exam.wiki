@@ -262,3 +262,19 @@ function handleForm() {
 exports.Start = guard.ensure(['get'], start);
 exports.HandleForm = guard.ensure(['post'], handleForm);
 ```
+
+## Saving Form Data
+
+* the `route:beforeComplete` event is used to store form data
+
+```
+var profileForm = server.forms.getForm('profile');
+
+if (profileForm.valid) {
+this.on(route.BeforeComplete', function() {
+ var formInfo = res.getViewData;
+ Transaction.wrap(function () {
+   status = customer.profile.credentials.setPassword(formInfo.newPassword, formInfo.currentPassword, true);
+ });
+}
+```
