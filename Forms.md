@@ -1,3 +1,11 @@
+## Prompts
+
+* Given localization requirements, implement and enhance templates, form definitions, static files, properties files, and persistent object attributes to ensure that localized pages are displayed as expected
+
+* Given a requirement, modify the appearance of a form, add validation and CSRF protection, and use bindings to process fields
+
+* Can use the Forms Framework to control the validation, rendering, and storing of consumer-entered values
+
 ## Docs
 [docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/Forms/WorkingWithForms.html?cp=0_5_9)
 
