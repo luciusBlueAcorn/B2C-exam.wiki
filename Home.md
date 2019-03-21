@@ -31,5 +31,5 @@ For more ways to drill this info, please consider watching these videos on the [
 
 * Developing with Commerce Cloud Storefront Reference Architecture
 
-These [flashcards](https://quizlet.com/223253510/demandware-flash-cards/) may be helpful
+These [flashcards](https://quizlet.com/275026585/sfcc-digital-developer-2018-flash-cards/) may be helpful
 
