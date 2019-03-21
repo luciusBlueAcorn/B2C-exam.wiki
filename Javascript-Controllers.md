@@ -55,6 +55,18 @@ server.get('World', cache.applyDefaultCache, function (req, res, next) {
 module.exports = server.exports();
 ```
 
+### Rending a JSON String
+
+```
+var server = require('server');
+server.get('Show', function(req, res, next) {
+ res.json({ value: 'Howdy'});
+ next();
+});
+module.exports = server.exports();
+```
+
+
 ### Debugging
 
 JS errors logged in the `customerror_* log` files
