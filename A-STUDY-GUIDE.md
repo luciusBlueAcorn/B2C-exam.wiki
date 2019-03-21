@@ -16,7 +16,7 @@
 
 8. Can create and manage jobs using the [job](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Jobs) scheduler
 
-9. Can use [Open Commerce APIs](https://github.com/luciusBlueAcorn/B2C-exam/wiki/OCAPI)s and Web Services
+9. Can use [Open Commerce APIs](https://github.com/luciusBlueAcorn/B2C-exam/wiki/OCAPI) and Web Services
 
 10. Can use appropriate techniques to troubleshoot issues with site code or site configuration as well as [optimize](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Best-Practices) site performance
 
