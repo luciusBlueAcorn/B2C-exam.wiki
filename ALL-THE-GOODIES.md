@@ -14,7 +14,7 @@
 
 7. Can use the [Forms](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Forms) Framework to control the validation, rendering, and storing of consumer-entered values
 
-8. Can create and manage jobs using the job scheduler
+8. Can create and manage jobs using the [job](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Jobs) scheduler
 
 9. Can use [Open Commerce APIs](https://github.com/luciusBlueAcorn/B2C-exam/wiki/OCAPI)s and Web Services
 
