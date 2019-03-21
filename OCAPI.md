@@ -7,7 +7,9 @@
 
 ## About
 
-RESTful API
+RESTful API to use outside of digital instance
+
+When using the digital instance, you use Commerce Cloud
 
 ## Types
 
