@@ -18,7 +18,7 @@
 
 9. Can use [Open Commerce APIs](https://github.com/luciusBlueAcorn/B2C-exam/wiki/OCAPI)s and Web Services
 
-10. Can use appropriate techniques to troubleshoot issues with site code or site configuration as well as optimize site performance
+10. Can use appropriate techniques to troubleshoot issues with site code or site configuration as well as [optimize](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Best-Practices) site performance
 
 # ENVIRONMENT SETUP
 
