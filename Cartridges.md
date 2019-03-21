@@ -30,6 +30,12 @@ Can contain
 `\cartridges\storefront_controllers` - functionality implemented with controllers
 `\cartridges\storefront_pipelines` - functionality implemented with pipelines
 
+### Three Layers
+
+1. Storefront Reference Architecture Core Code - Base Cartridge containing core storefront functionality and features
+2. Plugin cartridges - enhance the base functionality by integrating additional features, such as Link Partner cartridges, Apple Pay, wish list payment integrations, etc
+3. Branding cartridges - containing branding and custom functionality specific to your storefront
+
 # Configuration
 
 [register your cartridge](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/RegisterYourCartridge.html)
