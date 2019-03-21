@@ -1,3 +1,11 @@
+## Cartridges
+
+* Create unit tests for models
+* check for possible naming collisions
+* don't override pdict variables
+*don't delete properties off the pdict
+* don't replace something in pdict with something else with a different signature
+
 ## Controllers
 
 Only require modules when you need them, not at the top of a module
