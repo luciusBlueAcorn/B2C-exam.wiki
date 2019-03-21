@@ -26,6 +26,10 @@ Can contain
 * static content
 * WSDL files
 
+`\cartridges\storefront_core` - core functionality
+`\cartridges\storefront_controllers` - functionality implemented with controllers
+`\cartridges\storefront_pipelines` - functionality implemented with pipelines
+
 # Configuration
 
 [register your cartridge](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/RegisterYourCartridge.html)
@@ -90,3 +94,8 @@ Given the code for a storefront site, add the correct sequence of cartridge name
 1.DW Storefront Cartridge - new SF cartridge contains a copy of default SG cartridge available in SG demo site package
 2. DW Cartridge - use to build site specific reusable functionality, when there are multiple site in a production instance
   * create when functionality is: generic / reusable, integration to an external system, specific to a localized site
+
+# LINK Cartridges
+* predefined digital cartridges that integrate external web services with storefron
+* example : payment processors (Paypal), tax (Avalara)
+* enabled by config settings in business manager
