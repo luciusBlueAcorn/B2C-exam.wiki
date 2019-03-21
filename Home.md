@@ -25,11 +25,9 @@ For more ways to drill this info, please consider watching these videos on the [
 
 * Introduction to Commerce Cloud Business Manager
 
-* Cartridge and Commerce Cloud Storefront Reference Architecture
-
 * Commerce Cloud Digital Architecture Overview
 
-* Developing with Commerce Cloud Storefront Reference Architecture
+* Developing with Commerce Cloud Storefront Reference Architecture - **in depth, good to review after reading docs**
 
 These [flashcards](https://quizlet.com/275026585/sfcc-digital-developer-2018-flash-cards/) may be helpful
 
