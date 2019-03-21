@@ -35,3 +35,15 @@ add includes that affect the whole page to the top of the template
 
 confine your searchable attributes to the minimum number necessary for customer searches. Searchable attributes contribute greatly to the size of search indexes
 
+
+## Performance
+
+Compress static files
+
+Schedule jobs outside heavy traffic hours
+
+set web server timeouts
+
+monitor and diagnose with analytics, custom logs and profiler
+
+control center provides statistical graphs to help monitor the storefront's overall resource consumption
