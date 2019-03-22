@@ -68,7 +68,7 @@ app_custom_mycartridge: plugin_applepay : app_storefront_base
 Created directories:
 ```
 ├── cartridges
-    └── app_custom_mybrand
+    └── app_custom_storefront
         └── cartridge
                ...
 ├── dw.json
