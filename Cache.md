@@ -26,6 +26,8 @@
 
 
 # Best Practices
-* when using <iscache /> Caching statements are placed at the beginning of a template
+* when using `<iscache />` - Caching statements are placed at the beginning of a template
 
 * disable caching on sandboxes, development and staging environments. production is always on by default
+
+* set cache on controller rather than templates
