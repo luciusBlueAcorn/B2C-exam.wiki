@@ -41,17 +41,29 @@ Two Flavors: OCAPI, Custom
         {
             "name": "app.validate.basket",
             "script": "./hooks/validateBasket"
+        },
+        {
+            "name": "app.custom",
+            "script": "./hooks/custom"
         }
     ]
 }
 ```
 
-### Custom Hook Example
+### Calling a custom Hook Example
 
 ```
-return dw.system.HookMgr.callHook('app.payment.processor.default', 'Handle', {
-            Basket : cart
-        });
+return dw.system.HookMgr.callHook('app.custom', 'handleThisHook', argObj);
+```
+
+### Hook definition
+
+the above call hits a js file that looks something like
+
+```
+exports.handleThisHook = function(argObj) {
+// business logic
+}
 ```
 
 ### OCAPI Hooks
