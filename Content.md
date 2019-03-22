@@ -14,5 +14,7 @@ example"
 `<a href="$url('Search-Show', 'cgid', 'mens')$" >`
 
 1st param : 'controller-function'
+
 2nd param: resource type
+
 3rd param: identifier
