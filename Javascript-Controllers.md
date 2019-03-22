@@ -158,7 +158,7 @@ ex: `var base = require('*/cartridge/model/product/productBase');`
  * @module controllers/BMCustomFeeds
  */
 
-var boguard = require('bc_library/cartridge/scripts/boguard');
+var boguard = require('bc_library/cartridge/scripts/guard');
 var ISML = require('dw/template/ISML');
 
 function start() {
@@ -168,7 +168,13 @@ function start() {
     );
 }
 
-exports.Start = boguard.ensure(['get'], start);
+exports.Start = guard.ensure(['get'], start);
 ```
 
 **NOTE** by passing JSON with myParam, myParam will be loaded on a hashmap named `pdict` as `${pdict.myParam}`
+
+### About Guard
+
+Guard wraps controller functions. Acts as a request filter. Invokes the function if guard condition is met.
+
+example : `exports.EditProfile = guard.ensure(['get', 'https', 'loggedIn'], editProfile);`
