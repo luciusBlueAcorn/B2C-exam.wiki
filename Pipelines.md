@@ -1,12 +1,12 @@
+## Prompt
+
+Can describe the behavior of pipelines in existing sites or LINK cartridges
+
 ## Docs
 
 [working with pipelines](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/WorkingwithPipelines.html?resultof=%22%70%69%70%65%6c%69%6e%65%22%20%22%70%69%70%65%6c%69%6e%22%20)
 
 `Developing for Digital 1 Module 4`
-
-## Prompt
-
-Can describe the behavior of pipelines in existing sites or LINK cartridges
 
 ## About
 
