@@ -1,3 +1,7 @@
+## Prompts
+
+Configure and use the debugger to inspect script and pipeline functions
+
 ## Docs
 [debugging pipelines docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/Debugging.html?resultof=%22%70%69%70%65%6c%69%6e%65%73%22%20%22%70%69%70%65%6c%69%6e%22%20)
 
