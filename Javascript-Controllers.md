@@ -158,7 +158,7 @@ ex: `var base = require('*/cartridge/model/product/productBase');`
  * @module controllers/BMCustomFeeds
  */
 
-var boguard = require('bc_library/cartridge/scripts/guard');
+var guard = require('bc_library/cartridge/scripts/guard');
 var ISML = require('dw/template/ISML');
 
 function start() {
