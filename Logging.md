@@ -47,4 +47,4 @@ logToFileLib.debug('1. Line Item {0} with Tax Class {1} and Tax Rate {2}', lineI
 * `.getLogger(fileNamePrefix, category)` or `.getLogger(category)`
   * example `dw.system.Logger.getLogger('myCategory'); - logs to `log/Category.log`
   * example `dw.system.Logger.getLogger('myCategory.subCategory'); - logs to `log/myCategory.log` and `log/myCategory.subCategory`
-  * example `dw.system.Logger.getLogger('custom-prefix', 'myCategory'); - logs to `log/custom-prefix-myCategory.log`
+  * example `dw.system.Logger.getLogger('custom-prefix', 'myCategory').debug('some string {0} with attributes');` - logs to `log/custom-prefix-myCategory.log`
