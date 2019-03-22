@@ -66,7 +66,7 @@ server.get('Show', function(req, res, next) {
 module.exports = server.exports();
 ```
 
-### Res options
+### SFRA Res options
 
 `res.cacheExpirations` - sets cache expiration
 
@@ -75,6 +75,12 @@ module.exports = server.exports();
 `res.json(data)` - prints a JSON object back to the screen
 
 `res.setViewData(data)` - doesn't render anything, but sets the output object
+
+### SGJC res options
+
+`response.renderJSON`
+`response.setContentType('text/html')`
+`response.getWriter().printIn('<h1>Howdy</h1>')`
 
 ### Debugging
 
@@ -178,3 +184,7 @@ exports.Start = guard.ensure(['get'], start);
 Guard wraps controller functions. Acts as a request filter. Invokes the function if guard condition is met.
 
 example : `exports.EditProfile = guard.ensure(['get', 'https', 'loggedIn'], editProfile);`
+
+### SFRA vs SGJC
+
+[docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/index.jsp)
