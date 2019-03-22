@@ -6,6 +6,8 @@
 # Docs
 [docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/ScriptProgramming/ConfiguringCustomLoggingCategories.html)
 
+search the docs for `dw.system` to read about Logger
+
 # About
 
 * Log levels: fatal, Error, Warn, Info, Debug
