@@ -30,8 +30,8 @@ The following are rough questions / topics that came up during the exam
 * If you want to be able to issue unlimited gift cards what can you set for inventory
   * set backorderable flag
 
-* Adding a form in an existing controller — do you add an <action > or <submit> ??
-  * <action>
+* Adding a form in an existing controller — do you add an `<action >` or `<submit>` ??
+  * `<action>`
 
 * renderTemplate syntax
 ```isml.renderTemplate('helloworld', {
