@@ -18,8 +18,6 @@ The following are rough questions / topics that came up during the exam
 
 * System object attributes
 
-* Setting the local abbreviation on an order? Geolocation?
-
 
 ## RESEARCHED
 
@@ -80,11 +78,14 @@ isml.renderTemplate('helloworld', {
   * Product bundle: has its own SKU and price
   * Merchant Tools > Product and Catalogs > Products > Bundles tab
 
+* Setting the local abbreviation on an order? Geolocation?
+  * Order.customerLocaleID
+  * Order.getCustomerLocalID
 
 ## TOTAL UNKNOWNS
 
 * create a custom tag on the fly? (When not using ismodule…isinclude or some isscript)
-* Checking the performance of a controller ? (Response time? ….)
+* Checking the performance of a controller ? (Response time? hits? build time? ….)
 * Iterator vs collection ? performance (vs using search refinements)
 * performance / scalable : search hits... query for all products
 
