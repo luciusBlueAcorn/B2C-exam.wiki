@@ -72,19 +72,19 @@ The following are rough questions / topics that came up during the exam
 * Properties files syntax for locals
   * bundlename_local.properties
 
-* 1. If you convert pipeline to controller, then want to add debugging — controller debugger or script debugger
-* 1. ******* Script debugger
+* If you convert pipeline to controller, then want to add debugging — controller debugger or script debugger
+  * Script debugger
 
-* 1. multiple products as one product — set? Bundle ? How to create?
-* 1. *********
-* 1. Product bundle: has its own SKU and price, 
-* 1. Merchant Tools > Product and Catalogs > Products > Bundles tab
-
+* multiple products as one product — set? Bundle ? How to create?
+  * Product bundle: has its own SKU and price
+  * Merchant Tools > Product and Catalogs > Products > Bundles tab
 
 
-* 1. !!!!!!  create a custom tag on the fly? (When not using ismodule…isinclude or some isscript)
-* 1. !!!!!!  Checking the performance of a controller ? (Response time? ….)
-* 1. !!!!!!	Iterator vs collection ? performance (vs using search refinements)
-* 1. performance / scalable : search hits... query for all products
+## TOTAL UNKNOWNS
+
+* create a custom tag on the fly? (When not using ismodule…isinclude or some isscript)
+* Checking the performance of a controller ? (Response time? ….)
+* Iterator vs collection ? performance (vs using search refinements)
+* performance / scalable : search hits... query for all products
 
 
