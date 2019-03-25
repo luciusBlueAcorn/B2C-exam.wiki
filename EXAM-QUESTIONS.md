@@ -1,0 +1,90 @@
+## ABOUT
+
+The following are rough questions / topics that came up during the exam
+
+## QUESTIONS / TOPICS
+
+* Link in content asset to product page ( $url … $include ) ….
+
+* Sharing sites — where / how to import
+
+* Sharing data  — where / how to import
+
+* Business Manager > Content — what can be edited here ? (Assets…)
+
+* Bringing in a site catalog
+
+* Checking cache settings on storefront 
+
+* System object attributes
+
+* Setting the local abbreviation on an order? Geolocation?
+
+
+## RESEARCHED
+
+* Invalidating form element
+  * FormElement.invalidateFormElement(message)
+
+
+* If you want to be able to issue unlimited gift cards what can you set for inventory
+  * set backorderable flag
+
+* Adding a form in an existing controller — do you add an <action > or <submit> ??
+  * <action>
+
+* renderTemplate syntax
+```isml.renderTemplate('helloworld', {
+  Message: 'Hello, World!'
+});
+```
+
+* isslot syntax - params for including on a homepage inside a content asset
+```<isslot
+  id             = id                                 \\required
+  context        = "global" | "category" | "folder"   \\required
+  context-object = context-object                     \\required for category or folder context
+  description    = description                        \\required
+  preview-url    = url                                \\optional for category or folder context
+>
+```
+
+* Create a custom object — 
+  * dw.object.CustomObjectMgr.createCustomObject(type, key)
+
+* Setting up payments - Apple Pay
+  * Apple Pay:
+  * Merchant Tools > Site Preferences > Apple Pay
+
+* Disable credit cards
+  * Credit Cards: 
+  * Merchant Tools > Ordering > Payment Methods
+
+* Logging errors 
+  * Custom log files - custom-(prefix)-
+
+* Ocapi - find a product in a product-listings … configuring a route
+  * /product_lists/{list_id}/items/{item_id}	Retrieves an item from a public product list.
+
+* Sending form encoded data — SOAP, FTP, HTTP Form
+  * HTTP Form
+
+* Properties files syntax for locals
+  * bundlename_local.properties
+
+* 1. If you convert pipeline to controller, then want to add debugging — controller debugger or script debugger
+* 1. ******* Script debugger
+
+* 1. multiple products as one product — set? Bundle ? How to create?
+* 1. *********
+* 1. Product bundle: has its own SKU and price, 
+* 1. Merchant Tools > Product and Catalogs > Products > Bundles tab
+
+
+
+* 1. !!!!!!  create a custom tag on the fly? (When not using ismodule…isinclude or some isscript)
+* 1. !!!!!!  Checking the performance of a controller ? (Response time? ….)
+* 1. !!!!!!	Iterator vs collection ? performance (vs using search refinements)
+* 1. performance / scalable : search hits... query for all products
+
+
