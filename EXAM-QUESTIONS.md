@@ -34,7 +34,8 @@ The following are rough questions / topics that came up during the exam
   * `<action>`
 
 * renderTemplate syntax
-```isml.renderTemplate('helloworld', {
+```
+isml.renderTemplate('helloworld', {
   Message: 'Hello, World!'
 });
 ```
