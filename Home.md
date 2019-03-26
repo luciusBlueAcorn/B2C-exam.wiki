@@ -14,6 +14,10 @@ Happy Trails
 
 [The Study Guide](https://github.com/luciusBlueAcorn/B2C-exam/wiki/A-STUDY-GUIDE)
 
+## Post Exam
+
+Here are a list of [questions / topics](https://github.com/luciusBlueAcorn/B2C-exam/wiki/EXAM-QUESTIONS) that came up during the exam
+
 
 ## ps.
 
