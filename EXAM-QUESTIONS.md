@@ -136,6 +136,8 @@ isml.renderTemplate('helloworld', {
 ## TOTAL UNKNOWNS
 
 * Iterator vs collection ? performance (vs using search refinements)
+  * Iterators provide better speed than collections.
+  * oddly worded question about code improvement, probably pointing to apply a filter to the request rather than hand rolling one
 * performance / scalable : search hits... query for all products
 
 
