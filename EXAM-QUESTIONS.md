@@ -22,7 +22,7 @@ The following are rough questions / topics that came up during the exam
 
 * When to use session scope
 
-* Use of `guard`
+* Use of [guard](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Javascript-Controllers#about-guard)
 
 * Link in content asset to product page
   * $url()$ - creates an absolute url that retains the outer protocol
@@ -37,6 +37,7 @@ The following are rough questions / topics that came up during the exam
 
 * Creating custom tags with `<ismodule>`
   * Invoke the custom tag inside an ISML template. ( NOTE the use of `<isinclude template="util/modules">`)
+  * `Study Guide Cliff Notes pg 13`
 
 ```
 <html ...>
