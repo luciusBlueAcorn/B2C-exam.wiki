@@ -16,7 +16,7 @@ Happy Trails
 
 ## Post Exam
 
-Here are a list of [questions / topics](https://github.com/luciusBlueAcorn/B2C-exam/wiki/EXAM-QUESTIONS) that came up during the exam
+Here is a list of [questions / topics](https://github.com/luciusBlueAcorn/B2C-exam/wiki/EXAM-QUESTIONS) that came up during the exam
 
 
 ## ps.
