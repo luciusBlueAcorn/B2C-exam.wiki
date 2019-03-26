@@ -7,6 +7,8 @@ The following are rough questions / topics that came up during the exam
 * lazy loading
   * `require()`
 
+* cartridge path
+
 * creating / accessing custom attributes
 
 * Checking cache settings
