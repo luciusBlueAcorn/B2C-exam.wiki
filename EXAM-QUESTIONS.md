@@ -4,16 +4,18 @@ The following are rough questions / topics that came up during the exam
 
 ## QUESTIONS / TOPICS
 
-* Link in content asset to product page ( $url ) ….
-
-* Checking cache settings on storefront 
-
+* Checking cache settings
+  * hover with [cache profiler tool](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/StorefrontToolkit/Usingthecacheinformationtool.html?resultof=%22%63%61%63%68%65%22%20%22%63%61%63%68%22%20)
+  * Use the Site > Analytics > Technical Reports to view the Pipeline Performance
 * System object attributes
 
 * When to use session scope
 
 
 ## RESEARCHED
+
+* Link in content asset to product page
+  * $url()$ - creates an absolute url that retains the outer protocol
 
 * Bringing in a site catalog
   * [import / export catalog](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/ImportExport/CatalogObjectImportExport.html)
@@ -82,6 +84,9 @@ isml.renderTemplate('helloworld', {
 * Setting up payments - Apple Pay
   * Apple Pay:
   * Merchant Tools > Site Preferences > Apple Pay
+    * use to set the your site preferences
+  * Merchant Tools > Ordering > Payment Methods
+    * use to configure apple pay (countries, min max amount)
 
 * Disable credit cards
   * Credit Cards: 
@@ -113,9 +118,12 @@ isml.renderTemplate('helloworld', {
 * Business Manager > Content — what can be edited here ? (Assets…)
   * Content Assets, Folders, Images
 
+* Checking the performance of a controller ?
+  * Main metric is average response time
+  * indicators to for controllers to focus on improving performance are : high average run time and high hits
+
 ## TOTAL UNKNOWNS
 
-* Checking the performance of a controller ? (Response time? hits? build time? ….)
 * Iterator vs collection ? performance (vs using search refinements)
 * performance / scalable : search hits... query for all products
 
