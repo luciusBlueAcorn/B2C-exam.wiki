@@ -7,6 +7,10 @@ The following are rough questions / topics that came up during the exam
 * Link in content asset to product page ( $url ) ….
 
 * Sharing sites — where / how to import
+  * [import docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/ImportExport/UsingSiteImportExporttoCopyInstances.html?resultof=%22%72%65%6d%6f%74%65%22%20%22%72%65%6d%6f%74%22%20%22%69%6d%70%6f%72%74%22%20)
+  * Admin > Site Development > Site import and export
+  * local : upload zip from local machine
+  * remote : upload zip from remote networked machine (enter creds)
 
 * Sharing data  — where / how to import
 
