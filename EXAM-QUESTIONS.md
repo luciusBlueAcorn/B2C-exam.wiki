@@ -11,6 +11,7 @@ The following are rough questions / topics that came up during the exam
 
 * When to use session scope
 
+* Use of `guard`
 
 ## RESEARCHED
 
