@@ -6,8 +6,6 @@ The following are rough questions / topics that came up during the exam
 
 * Link in content asset to product page ( $url ) ….
 
-* Business Manager > Content — what can be edited here ? (Assets…)
-
 * Checking cache settings on storefront 
 
 * System object attributes
@@ -111,6 +109,9 @@ isml.renderTemplate('helloworld', {
 * Setting the local abbreviation on an order? Geolocation?
   * Order.customerLocaleID
   * Order.getCustomerLocalID
+
+* Business Manager > Content — what can be edited here ? (Assets…)
+  * Content Assets, Folders, Images
 
 ## TOTAL UNKNOWNS
 
