@@ -13,8 +13,6 @@ The following are rough questions / topics that came up during the exam
 
 * Use of `guard`
 
-## RESEARCHED
-
 * Link in content asset to product page
   * $url()$ - creates an absolute url that retains the outer protocol
 
