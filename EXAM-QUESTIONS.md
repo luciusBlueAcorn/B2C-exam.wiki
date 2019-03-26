@@ -4,6 +4,9 @@ The following are rough questions / topics that came up during the exam
 
 ## QUESTIONS / TOPICS
 
+* server connection issue
+ * make sure active server and auto upload are on
+
 * lazy loading
   * `require()`
 
