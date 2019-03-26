@@ -6,11 +6,7 @@ The following are rough questions / topics that came up during the exam
 
 * Link in content asset to product page ( $url ) ….
 
-* Sharing data  — where / how to import
-
 * Business Manager > Content — what can be edited here ? (Assets…)
-
-* Bringing in a site catalog
 
 * Checking cache settings on storefront 
 
@@ -20,6 +16,12 @@ The following are rough questions / topics that came up during the exam
 
 
 ## RESEARCHED
+
+* Bringing in a site catalog
+  * [import / export catalog](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/ImportExport/CatalogObjectImportExport.html)
+
+* Sharing data  — where / how to import
+  * [import / export cheat sheet](https://documentation.b2c.commercecloud.salesforce.com/DOC2/index.jsp?topic=%2Fcom.demandware.dochelp%2FImportExport%2FImportExportObjectCheatsheet.html)
 
 * Creating custom tags with `<ismodule>`
   * Invoke the custom tag inside an ISML template. ( NOTE the use of `<isinclude template="util/modules">`)
