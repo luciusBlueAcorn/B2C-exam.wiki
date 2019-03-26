@@ -91,8 +91,9 @@ isml.renderTemplate('helloworld', {
 >
 ```
 
-* Create a custom object — 
+* [create a custom object with API](https://documentation.b2c.commercecloud.salesforce.com/DOC2/index.jsp?topic=%2Fcom.demandware.dochelp%2FDWAPI%2Fscriptapi%2Fhtml%2Fapi%2Fclass_dw_object_CustomObjectMgr.html&resultof=%22createcustomobject%22%20) — 
   * dw.object.CustomObjectMgr.createCustomObject(type, key)
+  * `Study Guide Cliff Notes pg33`
 
 * Setting up payments - Apple Pay
   * Apple Pay:
