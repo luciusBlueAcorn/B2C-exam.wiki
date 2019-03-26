@@ -136,11 +136,12 @@ isml.renderTemplate('helloworld', {
   * Main metric is average response time
   * indicators to for controllers to focus on improving performance are : high average run time and high hits
 
+* Performance, search refinements vs iterators, collections
+  * oddly worded question about code improvement, probably pointing to apply a filter to the request rather than hand rolling one
+  * "Don't iterate over variants of a master on a search result page"
+
 ## TOTAL UNKNOWNS
 
-* Iterator vs collection ? performance (vs using search refinements)
-  * Iterators provide better speed than collections.
-  * oddly worded question about code improvement, probably pointing to apply a filter to the request rather than hand rolling one
 * performance / scalable : search hits... query for all products
 
 
