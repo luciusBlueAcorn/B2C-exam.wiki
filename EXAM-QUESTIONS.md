@@ -4,7 +4,7 @@ The following are rough questions / topics that came up during the exam
 
 ## QUESTIONS / TOPICS
 
-* Link in content asset to product page ( $url … $include ) ….
+* Link in content asset to product page ( $url ) ….
 
 * Sharing sites — where / how to import
 
@@ -17,6 +17,9 @@ The following are rough questions / topics that came up during the exam
 * Checking cache settings on storefront 
 
 * System object attributes
+
+* Search Indexes, incremental indexing & rebuilding
+  * [incremental indexing](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SearchandNavigation/Incrementalindexing.html)
 
 
 ## RESEARCHED
