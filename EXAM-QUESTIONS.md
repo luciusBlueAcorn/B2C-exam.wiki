@@ -6,12 +6,6 @@ The following are rough questions / topics that came up during the exam
 
 * Link in content asset to product page ( $url ) ….
 
-* Sharing sites — where / how to import
-  * [import docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/ImportExport/UsingSiteImportExporttoCopyInstances.html?resultof=%22%72%65%6d%6f%74%65%22%20%22%72%65%6d%6f%74%22%20%22%69%6d%70%6f%72%74%22%20)
-  * Admin > Site Development > Site import and export
-  * local : upload zip from local machine
-  * remote : upload zip from remote networked machine (enter creds)
-
 * Sharing data  — where / how to import
 
 * Business Manager > Content — what can be edited here ? (Assets…)
@@ -22,11 +16,38 @@ The following are rough questions / topics that came up during the exam
 
 * System object attributes
 
-* Search Indexes, incremental indexing & rebuilding
-  * [incremental indexing](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SearchandNavigation/Incrementalindexing.html)
+* When to use session scope
 
 
 ## RESEARCHED
+
+* Creating custom tags with `<ismodule>`
+  * Invoke the custom tag inside an ISML template. ( NOTE the use of `<isinclude template="util/modules">`)
+
+```
+<html ...>
+<isinclude template="util/modules">
+<head>
+...
+</head>
+<body>
+...
+<mymoduletag myattr="howdy" />
+</body>
+</html>
+```
+
+
+
+* Search Indexes, incremental indexing & rebuilding
+  * [incremental indexing](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SearchandNavigation/Incrementalindexing.html)
+
+* Sharing sites — where / how to import
+  * [import docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/ImportExport/UsingSiteImportExporttoCopyInstances.html?resultof=%22%72%65%6d%6f%74%65%22%20%22%72%65%6d%6f%74%22%20%22%69%6d%70%6f%72%74%22%20)
+  * Admin > Site Development > Site import and export
+  * local : upload zip from local machine
+  * remote : upload zip from remote networked machine (enter creds)
+
 
 * Invalidating form element
   * FormElement.invalidateFormElement(message)
@@ -91,7 +112,6 @@ isml.renderTemplate('helloworld', {
 
 ## TOTAL UNKNOWNS
 
-* create a custom tag on the fly? (When not using ismodule…isinclude or some isscript)
 * Checking the performance of a controller ? (Response time? hits? build time? ….)
 * Iterator vs collection ? performance (vs using search refinements)
 * performance / scalable : search hits... query for all products
