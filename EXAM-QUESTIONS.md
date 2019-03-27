@@ -117,6 +117,8 @@ isml.renderTemplate('helloworld', {
 
 * Properties files syntax for locals
   * bundlename_local.properties
+  * `account_en.properties`
+  * `account_fr_FR.properties`
 
 * If you convert pipeline to controller, then want to add debugging — controller debugger or script debugger
   * Script debugger
