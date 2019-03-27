@@ -4,11 +4,11 @@ You may have found yourself here in hopes of passing the B2C Commerce Developer 
 
 Just some things to note before you move on -
 
-The purpose of this wiki is largely my own attempt to find answers to the Exam Guide. These are brief notes I'm copying out from documentation to further ingrain the info into my noggin.
+The purpose of this wiki is largely my own attempt to find answers to the Exam Guide. These are brief notes I've copied out from documentation to further ingrain the info into my noggin.
 
-That said, **do not take them for gospel**. This notes in this wiki are not meant to provide a full picture.
+That said, **do not take them for gospel**. The notes in this wiki are not meant to provide a full picture.
 
-What would probably be most to your benefit is to refer to the included **documentation** links on each page. Those should steer you in the right direction.
+Refer to the included **documentation** links on each page. Those should steer you in the right direction.
 
 Also, reading the **Developing for Digital I** is a great start, and covers most of what appeared on my test. However, there are a good deal of nitty gritty questions that I was only able to find answers to deep in the Salesforce Docs.
 
@@ -18,7 +18,7 @@ Happy Trails
 
 ## Post Exam
 
-Here is a list of [questions / topics](https://github.com/luciusBlueAcorn/B2C-exam/wiki/EXAM-QUESTIONS) that came up during the exam.
+Here is a rough list of [questions / topics](https://github.com/luciusBlueAcorn/B2C-exam/wiki/EXAM-QUESTIONS) that came up during the exam.
 
 
 ## ps.
