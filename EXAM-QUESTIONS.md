@@ -19,6 +19,7 @@ The following are rough questions / topics that came up during the exam
 * content slot configuration in business manager
   * what content types can be used for particular scenarios
   * for example: what ways can you display top products... Recommendations, Products
+    * [configuring for recommendations](https://documentation.b2c.commercecloud.salesforce.com/DOC2/index.jsp?topic=%2Fcom.demandware.dochelp%2FRecommendations%2FConfiguringSlotsForPredictiveRecommendations.html)
 
 * [cartridge path](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Cartridges)
 
