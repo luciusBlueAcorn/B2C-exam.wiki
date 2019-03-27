@@ -53,8 +53,9 @@ French points to `app_storefront_base/cartridge/templates/resources/login_fr_FR.
 
 `label.input.login.email=E-mail`
 
-* first param - identifier
-* second param - file name in resource file
+* first param - key
+* second param - bundleName
+* third param - default Message
 
 
 ## localizing Static files
