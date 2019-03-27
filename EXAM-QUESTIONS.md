@@ -13,6 +13,9 @@ The following are rough questions / topics that came up during the exam
 * lazy loading
   * `require()`
 
+* what happens when the log file reaches its data cap?
+  * Logging will be suspended until the next day (00:00) once the 10 MB limit has been reached
+  * [understanding log files](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/UnderstandingLogFiles.html?resultof=%22%6c%6f%67%67%69%6e%67%22%20%22%6c%6f%67%22%20)
 * content slot configuration in business manager
   * what content types can be used for particular scenarios
   * for example: what ways can you display top products... Recommendations, Products
