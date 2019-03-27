@@ -4,6 +4,9 @@ The following are rough questions / topics that came up during the exam
 
 ## QUESTIONS / TOPICS
 
+* config needed to create a server connection
+  * hostname, business manager user name + password
+
 * [server connection issue](https://github.com/luciusBlueAcorn/B2C-exam/wiki/File-Sync-Issues)
   * make sure active server and auto upload are on
 
