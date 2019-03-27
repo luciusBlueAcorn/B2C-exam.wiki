@@ -10,13 +10,15 @@ That said, **do not take them for gospel**. This notes in this wiki are not mean
 
 What would probably be most to your benefit is to refer to the included **documentation** links on each page. Those should steer you in the right direction.
 
+Also, reading the **Developing for Digital I** is a great start, and covers most of what appeared on my test. However, there are a good deal of nitty gritty questions that I was only able to find answers to deep in the Salesforce Docs.
+
 Happy Trails
 
 [The Study Guide](https://github.com/luciusBlueAcorn/B2C-exam/wiki/A-STUDY-GUIDE)
 
 ## Post Exam
 
-Here is a list of [questions / topics](https://github.com/luciusBlueAcorn/B2C-exam/wiki/EXAM-QUESTIONS) that came up during the exam
+Here is a list of [questions / topics](https://github.com/luciusBlueAcorn/B2C-exam/wiki/EXAM-QUESTIONS) that came up during the exam.
 
 
 ## ps.
