@@ -2,7 +2,7 @@
 
 You may have found yourself here in hopes of passing the B2C Commerce Developer Certification exam.
 
-Just some things to note before you move on.
+Just some things to note before you move on -
 
 The purpose of this wiki is largely my own attempt to find answers to the Exam Guide. These are brief notes I'm copying out from documentation to further ingrain the info into my noggin.
 
