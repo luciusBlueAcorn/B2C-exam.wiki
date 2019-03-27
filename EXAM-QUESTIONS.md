@@ -13,6 +13,10 @@ The following are rough questions / topics that came up during the exam
 * lazy loading
   * `require()`
 
+* content slot configuration in business manager
+  * what content types can be used for particular scenarios
+  * for example: what ways can you display top products... Recommendations, Products
+
 * [cartridge path](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Cartridges)
 
 * creating / accessing [custom attributes](https://documentation.b2c.commercecloud.salesforce.com/DOC2/index.jsp?topic=%2Fcom.demandware.dochelp%2FCustomObjects%2FSystemobjectscustomattributetutorial.html)
