@@ -53,9 +53,9 @@ French points to `app_storefront_base/cartridge/templates/resources/login_fr_FR.
 
 `label.input.login.email=E-mail`
 
-* first param - key
-* second param - bundleName
-* third param - default Message
+* first param - key (aka localized string value to use)
+* second param - bundleName (aka name of properties file)
+* third param - default Message, or if null - use the key itself if key not found in any resource bundle
 
 
 ## localizing Static files
