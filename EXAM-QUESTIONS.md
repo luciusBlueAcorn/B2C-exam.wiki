@@ -16,7 +16,7 @@ The following are rough questions / topics that came up during the exam
 * [cartridge path](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Cartridges)
 
 * creating / accessing [custom attributes](https://documentation.b2c.commercecloud.salesforce.com/DOC2/index.jsp?topic=%2Fcom.demandware.dochelp%2FCustomObjects%2FSystemobjectscustomattributetutorial.html)
-  * available via `pdict.custom.attribute`
+  * available via `pdict.product.custom.attribute`
 
 * Checking cache settings
   * hover with [cache profiler tool](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/StorefrontToolkit/Usingthecacheinformationtool.html?resultof=%22%63%61%63%68%65%22%20%22%63%61%63%68%22%20)
