@@ -36,6 +36,7 @@ The following are rough questions / topics that came up during the exam
 
 * url syntax
  * [URLUtils](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/DWAPI/scriptapi/html/api/class_dw_web_URLUtils.html?cp=0_16_2_29_28)
+ * `$url('Controller-Function', 'type...as in cid, pid, cgid', 'query-string')`
 
 * Bringing in a site catalog
   * [import / export catalog](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/ImportExport/CatalogObjectImportExport.html)
