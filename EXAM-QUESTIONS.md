@@ -182,3 +182,6 @@ isml.renderTemplate('helloworld', {
 * Why is ProductSearchModel a good performant option?
 
 * Inventory List - OCAPI url to find specific search
+
+* Managing resources from an iphone without use of javascript?
+  * use OCAPI or webDAV...?
