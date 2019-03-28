@@ -16,6 +16,10 @@ The following are rough questions / topics that came up during the exam
 * what happens when the log file reaches its data cap?
   * Logging will be suspended until the next day (00:00) once the 10 MB limit has been reached
   * [understanding log files](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SiteDevelopment/UnderstandingLogFiles.html?resultof=%22%6c%6f%67%67%69%6e%67%22%20%22%6c%6f%67%22%20)
+
+* What to do when an external service times out?
+  * BM set up / code set up to listen for error event
+
 * content slot configuration in business manager
   * what content types can be used for particular scenarios
   * for example: what ways can you display top products... Recommendations, Products
@@ -29,11 +33,14 @@ The following are rough questions / topics that came up during the exam
 * Checking cache settings
   * hover with [cache profiler tool](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/StorefrontToolkit/Usingthecacheinformationtool.html?resultof=%22%63%61%63%68%65%22%20%22%63%61%63%68%22%20)
   * Use the Site > Analytics > Technical Reports to view the Pipeline Performance
-* System object attributes
+
+* Using system object attributes
+  * when to use built in or create your own
 
 * When to use session scope
 
 * Use of [guard](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Javascript-Controllers#about-guard)
+  * ex. how to guard a post over https?
 
 * Link in content asset to product page
   * $url()$ - creates an absolute url that retains the outer protocol
@@ -44,6 +51,8 @@ The following are rough questions / topics that came up during the exam
 
 * Bringing in a site catalog
   * [import / export catalog](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/ImportExport/CatalogObjectImportExport.html)
+
+* Exporting a Master catalog filtered by just items in the site catalog
 
 * Sharing data  — where / how to import
   * [import / export cheat sheet](https://documentation.b2c.commercecloud.salesforce.com/DOC2/index.jsp?topic=%2Fcom.demandware.dochelp%2FImportExport%2FImportExportObjectCheatsheet.html)
@@ -66,7 +75,6 @@ The following are rough questions / topics that came up during the exam
 ```
 
 
-
 * Search Indexes, incremental indexing & rebuilding
   * [incremental indexing](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SearchandNavigation/Incrementalindexing.html)
 
@@ -76,16 +84,20 @@ The following are rough questions / topics that came up during the exam
   * local : upload zip from local machine
   * remote : upload zip from remote networked machine (enter creds)
 
+  * How to bring staging into sandbox
+
 
 * Invalidating form element
-  * FormElement.invalidateFormElement(message)
-
+  * FormElement.invalidateFormElement()
+  * [docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/DWAPI/pipeletapi/html/api/pipelet.InvalidateFormElement.html?resultof=%22%69%6e%76%61%6c%69%64%61%74%65%66%6f%72%6d%65%6c%65%6d%65%6e%74%22%20%22%69%6e%76%61%6c%69%64%61%74%65%66%6f%72%6d%65%6c%22%20)
 
 * If you want to be able to issue unlimited gift cards what can you set for inventory
-  * set backorderable flag
+  * set to perpetual
+  * [docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/DWAPI/scriptapi/html/api/class_dw_catalog_ProductInventoryRecord.html?resultof=%22%70%65%72%70%65%74%75%61%6c%22%20%22%70%65%72%70%65%74%75%22%20)
 
-* Adding a form in an existing controller — do you add an `<action >` or `<submit>` ??
+* Adding a form in an existing controller, what do you need?
   * `<action>`
+  * add new key                                         
 
 * renderTemplate syntax
 ```
@@ -111,16 +123,23 @@ isml.renderTemplate('helloworld', {
 * Setting up payments - Apple Pay
   * Apple Pay:
   * Merchant Tools > Site Preferences > Apple Pay
-    * use to set the your site preferences
-  * Merchant Tools > Ordering > Payment Methods
-    * use to configure apple pay (countries, min max amount)
 
 * Disable credit cards
   * Credit Cards: 
   * Merchant Tools > Ordering > Payment Methods
 
+* correct URL for a sandbox site ( OCAPI )
+
+* CSRF troubleshooting strategies
+
 * Logging errors 
   * Custom log files - custom-(prefix)-
+
+* What should you do if logging reaches a quota?
+  * refactor
+
+* What would you use to make sure taxes are calculated correctly in the checkout ( OCAPI )?
+  * [basket.calculate](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/DWAPI/scriptapi/html/api/class_dw_order_hooks_CalculateHooks.html?resultof=%22%62%61%73%6b%65%74%22%20%22%63%61%6c%63%75%6c%61%74%65%22%20%22%63%61%6c%63%75%6c%22%20)
 
 * Ocapi - find a product in a product-listings … configuring a route
   * /product_lists/{list_id}/items/{item_id}	Retrieves an item from a public product list.
@@ -132,6 +151,11 @@ isml.renderTemplate('helloworld', {
   * bundlename_local.properties
   * `account_en.properties`
   * `account_fr_FR.properties`
+
+* Where are properties resources?
+  * templates/resources
+
+* 
 
 * If you convert pipeline to controller, then want to add debugging — controller debugger or script debugger
   * Script debugger
@@ -148,15 +172,15 @@ isml.renderTemplate('helloworld', {
   * Content Assets, Folders, Images
 
 * Checking the performance of a controller ?
-  * Main metric is average response time
-  * indicators to for controllers to focus on improving performance are : high average run time and high hits
+  * Without network: Processing time
+  * indicators to for controllers to focus on improving performance are : high average run time ( Average Time ) and high hits
 
 * Performance, search refinements vs iterators, collections
-  * oddly worded question about code improvement, probably pointing to apply a filter to the request rather than hand rolling one
-  * "Don't iterate over variants of a master on a search result page"
+  * **AVOID post processing**
 
-## TOTAL UNKNOWNS
+* ProductSearchModel, ProductSearchHit ... best performance?
+  * [docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/DWAPI/scriptapi/html/api/package_dw_catalog.html?resultof=%22%70%72%6f%64%75%63%74%73%65%61%72%63%68%6d%6f%64%65%6c%22%20)
 
-* performance / scalable : search hits... query for all products
+* Why is ProductSearchModel a good performant option?
 
-
+* Inventory List - OCAPI url to find specific search
