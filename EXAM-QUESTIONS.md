@@ -39,6 +39,10 @@ The following are rough questions / topics that came up during the exam
 
 * When to use session scope
 
+* A cartridge is not executing on the sandbox - what 2 things should you check?
+  * answers include: making sure the server creds are right, making sure the target version is correct, making sure the cartridge is the correct version...
+  * **RESEARCH** 
+
 * Use of [guard](https://github.com/luciusBlueAcorn/B2C-exam/wiki/Javascript-Controllers#about-guard)
   * ex. how to guard a post over https?
 
@@ -53,6 +57,7 @@ The following are rough questions / topics that came up during the exam
   * [import / export catalog](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/ImportExport/CatalogObjectImportExport.html)
 
 * Exporting a Master catalog filtered by just items in the site catalog
+  * **RESEARCH** 
 
 * Sharing data  — where / how to import
   * [import / export cheat sheet](https://documentation.b2c.commercecloud.salesforce.com/DOC2/index.jsp?topic=%2Fcom.demandware.dochelp%2FImportExport%2FImportExportObjectCheatsheet.html)
@@ -77,6 +82,7 @@ The following are rough questions / topics that came up during the exam
 
 * Search Indexes, incremental indexing & rebuilding
   * [incremental indexing](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/SearchandNavigation/Incrementalindexing.html)
+  * If you add a custom attribute, what two ways can you rebuild the index?
 
 * Sharing sites — where / how to import
   * [import docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/ImportExport/UsingSiteImportExporttoCopyInstances.html?resultof=%22%72%65%6d%6f%74%65%22%20%22%72%65%6d%6f%74%22%20%22%69%6d%70%6f%72%74%22%20)
@@ -90,6 +96,8 @@ The following are rough questions / topics that came up during the exam
 * Invalidating form element
   * FormElement.invalidateFormElement()
   * [docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/DWAPI/pipeletapi/html/api/pipelet.InvalidateFormElement.html?resultof=%22%69%6e%76%61%6c%69%64%61%74%65%66%6f%72%6d%65%6c%65%6d%65%6e%74%22%20%22%69%6e%76%61%6c%69%64%61%74%65%66%6f%72%6d%65%6c%22%20)
+  * **RESEARCH THIS** Not clear if you can say something like `myForm.formId.invalidateFormElement()` or if you say `myForm.invalidateFormElement("formId")`
+    * It seems like the docs say that the argument for invalidateFormElement is for an error message, but I'm unclear on this
 
 * If you want to be able to issue unlimited gift cards what can you set for inventory
   * set to perpetual
@@ -124,13 +132,18 @@ isml.renderTemplate('helloworld', {
   * Apple Pay:
   * Merchant Tools > Site Preferences > Apple Pay
 
+  * **RESEARCH** There are options for Apple Pay in Merchant Tools > Ordering > Payment Methods as well, but not sure which is the appropriate for how to enable/disable for particular countries
+
 * Disable credit cards
   * Credit Cards: 
   * Merchant Tools > Ordering > Payment Methods
 
 * correct URL for a sandbox site ( OCAPI )
+  * note use of `/s/` in the url to specify the sandbox
 
 * CSRF troubleshooting strategies
+  * check that token is passed?
+  * **RESEARCH**
 
 * Logging errors 
   * Custom log files - custom-(prefix)-
@@ -142,7 +155,12 @@ isml.renderTemplate('helloworld', {
   * [basket.calculate](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/DWAPI/scriptapi/html/api/class_dw_order_hooks_CalculateHooks.html?resultof=%22%62%61%73%6b%65%74%22%20%22%63%61%6c%63%75%6c%61%74%65%22%20%22%63%61%6c%63%75%6c%22%20)
 
 * Ocapi - find a product in a product-listings … configuring a route
-  * /product_lists/{list_id}/items/{item_id}	Retrieves an item from a public product list.
+  * **RESEARCH**
+  * the question lists some options like:
+    * Inventory/**
+    * Inventory/**
+    * baskets/**
+    * inventory specific search
 
 * Sending form encoded data — SOAP, FTP, HTTP Form
   * HTTP Form
@@ -163,8 +181,7 @@ isml.renderTemplate('helloworld', {
   * Merchant Tools > Product and Catalogs > Products > Bundles tab
 
 * Setting the local abbreviation on an order? Geolocation?
-  * Order.customerLocaleID
-  * Order.getCustomerLocalID
+  * **RESEARCH** Do you use a custom attr or custom object, or can you use the built in geolocation attr on Object
 
 * Business Manager > Content — what can be edited here ? (Assets…)
   * Content Assets, Folders, Images
@@ -178,10 +195,11 @@ isml.renderTemplate('helloworld', {
 
 * ProductSearchModel, ProductSearchHit ... best performance?
   * [docs](https://documentation.b2c.commercecloud.salesforce.com/DOC2/topic/com.demandware.dochelp/DWAPI/scriptapi/html/api/package_dw_catalog.html?resultof=%22%70%72%6f%64%75%63%74%73%65%61%72%63%68%6d%6f%64%65%6c%22%20)
+  * **RESEARCH**
 
 * Why is ProductSearchModel a good performant option?
-
-* Inventory List - OCAPI url to find specific search
+  * **RESEARCH**
 
 * Managing resources from an iphone without use of javascript?
   * use OCAPI or webDAV...?
+  * **RESEARCH**
